@@ -1,0 +1,1 @@
+O desenvolvimento das bibliotecas deve ser feito em branchs dedicadas a cada uma, no diretório `dev`. eg: `dev/feat-eslint-config-ts-react-app`. A branch **master** deve conter apenas merges de pull requests. Manter essa branch "liver" tornará possível adicionar um processo de CI para publicar o pacote no NPM quando algum merge for realizado com sucesso. Entre outras vantagens.
