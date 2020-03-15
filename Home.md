@@ -1,3 +1,3 @@
 ## Diretrizes para o desenvolvimento neste repositório
 
-- O desenvolvimento das bibliotecas deve ser feito em branchs dedicadas a cada uma, no diretório `dev`. eg: `dev/feat-eslint-config-ts-react-app`. A branch **master deve conter apenas merges de Pull Requests**. Manter essa branch "livre" tornará possível adicionar um processo de CI para publicar o pacote no NPM quando algum merge for realizado com sucesso. Entre outras vantagens.
+- O desenvolvimento das bibliotecas deve ser feito em branchs dedicadas a cada uma, no diretório `dev`. eg: `dev/feat-eslint-config-ts-react-app`. A branch **master deve conter apenas merges de Pull Requests**. Manter essa branch "livre" tornará possível adicionar um processo de CI para publicar o pacote no NPM quando algum merge for realizado com sucesso (ou usando a Action https://github.com/pascalgn/npm-publish-action). Entre outras vantagens.
